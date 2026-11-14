@@ -1,0 +1,31 @@
+
+function ProjectCard({ title, description, technologies, status, github }) {
+  return (
+    <article className="project-card">
+      <div className="project-top">
+        <span className="project-icon">&lt;/&gt;</span>
+        <span className="project-status">{status}</span>
+      </div>
+
+      <h3>{title}</h3>
+      <p>{description}</p>
+
+      <div className="project-tech">
+        {technologies.map((technology) => (
+          <span key={technology}>{technology}</span>
+        ))}
+      </div>
+
+      <a
+        href={github}
+        target="_blank"
+        rel="noreferrer"
+        className="project-link"
+      >
+        View on GitHub ↗
+      </a>
+    </article>
+  );
+}
+
+export default ProjectCard;
