@@ -3,22 +3,41 @@ function Skills() {
   const skillGroups = [
     {
       title: 'Frontend Development',
-      skills: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Responsive Design'],
+      skills: ['React.js'],
     },
     {
       title: 'Backend Development',
-      skills: ['Java', 'Spring Boot', 'Hibernate', 'JDBC', 'REST APIs'],
+      skills: ['Java', 'Spring Boot', 'REST APIs'],
     },
     {
       title: 'Database',
-      skills: ['MySQL', 'ChromaDB', 'FAISS'],
+      skills: ['MySQL', 'ChromaDB'],
     },
     {
-      title: 'AI & Generative AI',
-      skills: ['Python', 'LangChain', 'RAG', 'Hugging Face', 'LLM Integration', 'FastAPI'],
+      title: 'AI & Machine Learning',
+      skills: [
+        'Python',
+        'Machine Learning',
+        'Deep Learning',
+        'NLP',
+        'scikit-learn',
+        'PyTorch',
+      ],
     },
     {
-      title: 'Tools',
+      title: 'Generative AI & Agentic AI',
+      skills: [
+        'LLMs',
+        'RAG',
+        'LangChain',
+        'LangGraph',
+        'Multi-Agent Systems',
+        'Hugging Face',
+        'FastAPI',
+      ],
+    },
+    {
+      title: 'Tools & Technologies',
       skills: ['Git', 'GitHub', 'Docker', 'VS Code', 'Postman'],
     },
   ];

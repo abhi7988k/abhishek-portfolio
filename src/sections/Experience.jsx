@@ -2,23 +2,22 @@
 function Experience() {
   const experiences = [
     {
-      role: 'Frontend Developer',
+      role: 'Frontend Engineer',
       company: 'Tata Consultancy Services (TCS)',
-      period: 'Professional Experience',
+      period: '17 September 2025 – Present',
       description: [
-        'Developing and maintaining frontend screens based on business requirements.',
-        'Working on UI implementation and integrating screens with application functionality.',
-        'Collaborating with team members to support development and resolve issues.',
+        'Develop and maintain user interface components using React.js based on business requirements.',
+        'Build and enhance application screens, reusable components and frontend functionality.',
+        'Work with Spring Boot-based backend services to support application integration and business workflows.',
+        'Integrate frontend functionality with backend APIs and handle data exchange between application layers.',
+        'Collaborate with team members to troubleshoot issues, implement enhancements and support software delivery.',
       ],
-    },
-    {
-      role: 'Web Developer Intern',
-      company: 'Bharat Intern',
-      period: 'January 2024 – February 2024',
-      description: [
-        'Worked on frontend development using HTML and CSS.',
-        'Created web page layouts and implemented styling.',
-        'Practiced responsive web design fundamentals.',
+      focus: 'AI Agent Development',
+      additionalDescription: [
+        'Contribute to developing AI-powered agents for intelligent task automation.',
+        'Work with LLMs, prompt engineering and agent workflows.',
+        'Implement tool integration and conversational capabilities.',
+        'Support agent testing, debugging and performance improvements.',
       ],
     },
   ];
@@ -39,6 +38,14 @@ function Experience() {
 
             <ul>
               {item.description.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+
+            <h4>{item.focus}</h4>
+
+            <ul>
+              {item.additionalDescription.map((point) => (
                 <li key={point}>{point}</li>
               ))}
             </ul>

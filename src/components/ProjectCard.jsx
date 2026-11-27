@@ -16,14 +16,16 @@ function ProjectCard({ title, description, technologies, status, github }) {
         ))}
       </div>
 
-      <a
-        href={github}
-        target="_blank"
-        rel="noreferrer"
-        className="project-link"
-      >
-        View on GitHub ↗
-      </a>
+      {github && (
+        <a
+          href={github}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="project-link"
+        >
+          View on GitHub ↗
+        </a>
+      )}
     </article>
   );
 }

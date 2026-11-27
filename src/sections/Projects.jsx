@@ -4,28 +4,38 @@ import ProjectCard from '../components/ProjectCard';
 function Projects() {
   const projects = [
     {
-      title: 'EnterpriseIQ',
+      title: 'EnterpriseIQ – Enterprise AI Knowledge Assistant',
       description:
-        'A full stack enterprise application built with React, Spring Boot and MySQL. Currently under development.',
-      technologies: ['React.js', 'Spring Boot', 'Java', 'MySQL'],
-      status: 'In Development',
-      github: 'https://github.com/yourusername',
+        'An AI-powered document question-answering application using Retrieval-Augmented Generation (RAG). It processes PDF documents, creates embeddings, performs semantic search with ChromaDB, and generates context-grounded answers using LLMs. The application integrates a FastAPI AI service with Spring Boot and a React frontend.',
+      technologies: [
+        'Python',
+        'FastAPI',
+        'LangChain',
+        'RAG',
+        'Hugging Face',
+        'ChromaDB',
+        'Spring Boot',
+        'React.js',
+        'MySQL',
+      ],
+      status: 'Project',
+      github: 'https://github.com/abhi7988k/enterpriseiq-ai',
     },
     {
-      title: 'AI-Powered RAG Chatbot',
+      title: 'Multimodal AI Agent – Intelligent Research Assistant',
       description:
-        'A document question-answering application that uses retrieval augmented generation to retrieve relevant information from uploaded documents.',
-      technologies: ['React', 'Python', 'FastAPI', 'LangChain', 'ChromaDB'],
-      status: 'Project',
-      github: 'https://github.com/yourusername',
-    },
-    {
-      title: 'Banking Management System',
-      description:
-        'A Java-based banking application developed to practice banking operations, database connectivity and desktop application development.',
-      technologies: ['Java', 'Java Swing', 'JDBC', 'MySQL'],
-      status: 'Project',
-      github: 'https://github.com/yourusername',
+        'A multi-agent AI research assistant that uses LangGraph to coordinate agent workflows, select tools, and handle user queries. It includes conversational memory, tool integration, input validation, and error handling, with capabilities for web research and document analysis.',
+      technologies: [
+        'Python',
+        'LangGraph',
+        'LLMs',
+        'Multi-Agent Systems',
+        'Tool Calling',
+        'Tavily',
+        'Document Processing',
+      ],
+      status: 'In Progress',
+      github: 'https://github.com/abhi7988k/multimodal-ai-agent',
     },
   ];
 
@@ -33,7 +43,7 @@ function Projects() {
     <section id="projects" className="section">
       <div className="section-heading">
         <p>WHAT I HAVE BUILT</p>
-        <h2>My Projects</h2>
+        <h2>AI/ML Projects</h2>
       </div>
 
       <div className="projects-grid">

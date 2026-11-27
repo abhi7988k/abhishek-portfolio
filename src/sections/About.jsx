@@ -9,33 +9,50 @@ function About() {
 
       <div className="about-content">
         <div className="about-text">
-          <h3>Software Developer passionate about technology.</h3>
+          <h3>AI/ML Engineer passionate about building intelligent solutions.</h3>
 
           <p>
-            I am a Software Developer with experience in frontend
-            development and hands-on knowledge of full stack
-            application development.
+            I am an AI/ML enthusiast and software professional with
+            experience at Tata Consultancy Services (TCS), where I work
+            on frontend development and application integration.
           </p>
 
           <p>
-            I have worked with React.js, Java, Spring Boot, JavaScript,
-            Python and MySQL. I also have practical experience building
-            AI-powered applications using LangChain, RAG and vector
-            databases.
+            My primary interests are Machine Learning, Generative AI,
+            Large Language Models (LLMs), and Retrieval-Augmented
+            Generation (RAG). I have hands-on experience building
+            AI-powered applications using Python, LangChain, LangGraph,
+            FastAPI, Hugging Face, and vector databases such as ChromaDB.
           </p>
 
           <p>
-            I enjoy learning new technologies, building practical
-            projects and developing solutions that solve real-world
-            problems.
+            I have also worked on multi-agent AI systems using LangGraph,
+            focusing on agent workflows, tool selection, and conversational
+            memory. I enjoy experimenting with new AI technologies and
+            turning ideas into practical applications.
           </p>
         </div>
 
         <div className="about-info">
-          <div><strong>Experience</strong><span>Professional experience at TCS</span></div>
-          <div><strong>Education</strong><span>Bachelor of Computer Applications</span></div>
-          <div><strong>Focus</strong><span>Full Stack & Generative AI</span></div>
-          <div><strong>Location</strong><span>Gaya, Bihar, India</span></div>
+          <div>
+            <strong>Experience</strong>
+            <span>Professional experience at TCS</span>
+          </div>
+
+          <div>
+            <strong>Education</strong>
+            <span>BCA | MCA (Pursuing)</span>
+          </div>
+
+          <div>
+            <strong>Specialization</strong>
+            <span>AI/ML, Generative AI & Multi-Agent Systems</span>
+          </div>
+
+          <div>
+            <strong>Core Technologies</strong>
+            <span>Python, LangChain, LangGraph, RAG & FastAPI</span>
+          </div>
         </div>
       </div>
     </section>
